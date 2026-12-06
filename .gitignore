@@ -1,0 +1,33 @@
+
+# ROOM404 - Git Ignore
+
+# Vivado build output
+/build/
+/.Xil/
+/xsim.dir/
+
+# Vivado generated project directories
+*.cache/
+*.runs/
+*.sim/
+*.gen/
+*.hw/
+*.ip_user_files/
+
+# Vivado temporary files
+*.jou
+*.log
+*.str
+*.wdb
+*.pb
+*.dcp
+
+# Generated bitstreams
+*.bit
+*.bin
+*.ltx
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+desktop.ini
